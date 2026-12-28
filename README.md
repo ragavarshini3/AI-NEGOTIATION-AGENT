@@ -20,7 +20,7 @@ The system demonstrates how AI agents can interact, negotiate terms, evaluate pr
 * ⚡ Real-time negotiation simulation
 
 ---
-
+ 
 ## Project Architecture
 
 ```text
